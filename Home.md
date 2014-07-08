@@ -20,3 +20,5 @@
 * Export to appleseed.studio or rendering within Blender's image editor
 * Selective geometry export (for faster re-export and re-rendering of scenes)
 * Material preview rendering
+
+Note that at the time of this writing only Blender 2.71 is supported, on 64-bit operating systems (Windows, OSX and Linux).
