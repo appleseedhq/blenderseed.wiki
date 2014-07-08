@@ -10,4 +10,10 @@ Extract the _blenderseed_ folder from the .zip file.  Move or copy the _blenders
 ## Usage
 If the addon was installed successfully, you will see it among your addons under the "Render" category.  Enable the addon, and click the small triangle to the left of the words "Render: appleseed".  You will see a text field with a file path selector next to the words "Appleseed binary directory".  Use the file path selector to point the addon to your appleseed installation's /bin directory (the directory containing appleseed.cli.exe and appleseed.studio.exe).  
 
+![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/1_blenderseed_user_preferences.png)
+
 Save your user preferences.  
+
+Select "appleseed" from the render dropdown selector.
+
+![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/2_blenderseed_render_dropdown.png)
