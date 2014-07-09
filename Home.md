@@ -1,3 +1,4 @@
+![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/blenderseed.png)  
 # Welcome to the **blenderseed** wiki!  
 
 **blenderseed** is a Blender-to-[appleseed](http://appleseedhq.net) exporter.  **blenderseed** includes support for the following features of appleseed:  
