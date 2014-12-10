@@ -1,7 +1,7 @@
 ![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/blenderseed.png)  
 # Welcome to the **blenderseed** wiki!  
 
-[Get blenderseed for your OS](https://github.com/appleseedhq/blenderseed/releases)
+[Get blenderseed for your OS](https://github.com/appleseedhq/blenderseed/releases)  
 [Installation Instructions](https://github.com/appleseedhq/blenderseed/wiki/Installation)
 
 **blenderseed** is a Blender-to-[appleseed](http://appleseedhq.net) exporter.  **blenderseed** includes support for the following features of appleseed:  
