@@ -8,18 +8,16 @@ From within Blender, open the User Preferences (usual hotkey is Ctrl+Alt+U) and 
   
 *Alternative manual installation:*
 
-Extract the _blenderseed_ folder from the .zip file. Move or copy the _blenderseed_ folder to your Blender installation's /scripts/addons directory. The addon relies on being able to find the _blenderseed_ folder in one of a few conspicuous places, so be sure to install the folder under "addons" or "addons_contrib".  
+Extract the _blenderseed_ folder from the .zip file. Move or copy the _blenderseed_ folder to your Blender installation's `/scripts/addons` directory. The addon relies on being able to find the `blenderseed` folder in one of a few conspicuous places, so be sure to install the folder under `addons` or `addons_contrib`.  
 
-Note: The addon depends on the folder being named correctly as "blenderseed".
+Note: The addon depends on the folder being named correctly as `blenderseed`.
 
 ### Configure
 
 If the addon was installed successfully, you will see it among your addons under the "Render" category. Enable the addon, and click the small triangle to the left of the words "Render: appleseed". You will see a text field with a file path selector next to the words "appleseed binary directory". Use the file path selector to point the addon to your appleseed installation's `bin` directory (the directory containing `appleseed.cli.exe` and `appleseed.studio.exe`).  
 
-![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/1_blenderseed_user_preferences.png)
+![Blender User Preferences Dialog](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/blenderseed-addon-installation.png)
 
 Save your user preferences.  
 
 Select "appleseed" from the render dropdown selector.
-
-![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/2_blenderseed_render_dropdown.png)
