@@ -1,4 +1,4 @@
-## Welcome to the **blenderseed** wiki!
+### User Documentation
 
 * [[Installation]]
 * [[Getting Started: Render Settings]]
