@@ -44,7 +44,6 @@ Normal / bump mapping is added to the material by connecting an Image Texture no
 As the appleseed Node Tree is edited, the material's Preview panel will continue to render previews of the material.  
 
 ![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/18_blenderseed_nod_material.png)  
-A note: generally, the material preview is only updated when a property such as a numeric slider, check box, dropdown selector, color, etc., is changed. _Disconnecting and connecting nodes has no effect on the material preview._  To update the material preview after disconnecting or connecting a node, simply click one of these types of properties.  
-  
+   
   
 **A warning:** Re-using node trees for multiple materials generates errors at the moment.  Simply use the same material instead of re-using the node tree, or copy / paste the nodes from an existing node tree into a new node tree.  
