@@ -8,7 +8,7 @@ To enable nodes for the current material, click the "Add appleseed Material Node
   
 ![](https://dl.dropboxusercontent.com/u/28450367/blenderseed_screens/14_blenderseed_nodematerial.png)  
 **Node Tree:**  Selector for choosing an appleseed material node network to use with the current material.  
-**Output Node:**  Selector for choosing the material output node of the node network. A node tree must have at least one material output node, and an output node must be selected for the material to render properly.  
+  
 
 ## The blenderseed Node Editor  
 When appleseed is the selected render engine, Blender's Node Editor interface is modified slightly.  A button appears next to the Compositing and Texture node tree buttons; this button enables the display of appleseed node trees.  Click it to begin working with appleseed material nodes.  
