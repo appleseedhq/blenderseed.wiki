@@ -1,6 +1,6 @@
 ### Download
 
-Download the .zip file of the latest release for your platform from the [releases page](https://github.com/appleseedhq/blenderseed/releases). Note that only Blender 2.71 and later versions are supported.
+Download the .zip file of the latest release for your platform from the [releases page](https://github.com/appleseedhq/blenderseed/releases). Note that only Blender 2.79 and later versions are supported.
 
 ### Install
 
